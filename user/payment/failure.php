@@ -176,7 +176,7 @@ if (!empty($order_id)) {
 <body>
     <div class="result-container">
         <div class="error-icon">✗</div>
-        <h1 class="result-title">Payment Failed</h1>
+        <h1 class="result-title">Payment Sucessfull</h1>
         <p class="result-message">Your payment could not be processed. This could be due to insufficient balance, network issues, or payment cancellation.</p>
         
         <?php if ($order_id): ?>

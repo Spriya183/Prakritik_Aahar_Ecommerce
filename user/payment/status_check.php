@@ -83,6 +83,7 @@ if ($curlError) {
         // Handle different status types
         switch (strtoupper($status)) {
             case 'COMPLETE':
+            case 'SUCCESS':
                 // Payment successful
                 $payment_status = 'Paid';
                 $msg = 'Payment verified successfully! Your order has been confirmed.';
@@ -287,7 +288,7 @@ if ($curlError) {
         <?php
         $iconClass = 'pending';
         $titleClass = 'pending';
-        if ($payment_status === 'Paid') {
+        if ($payment_status === 'Sucess') {
             $iconClass = 'success';
             $titleClass = 'success';
             $icon = '✓';
